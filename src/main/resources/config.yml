@@ -1,0 +1,111 @@
+# OriumsKits - by oiVoid | Cor principal: azul claro (#4FC3F7)
+# Textos usam MiniMessage.
+prefix: "<gradient:#4FC3F7:#B3E5FC><bold>Kits</bold></gradient> <dark_gray>» <gray>"
+
+# Registra no console quando alguém resgata um kit.
+log-claims: true
+
+claim:
+  # Limpa o inventário inteiro (mochila, hotbar, armadura e mão secundária) ANTES de entregar o kit.
+  # Vale para /kit <nome> e para o menu. Pode ser sobrescrito por kit com /kit limpar <kit> <sim|nao|padrao>.
+  clear-inventory: true
+  # Mesma regra para o comando de staff /kit dar <jogador> <kit>.
+  clear-on-give: true
+  # Avisa o jogador que o inventário foi limpo.
+  notify-clear: true
+
+sounds:
+  success: "entity.player.levelup"
+  error: "entity.villager.no"
+  click: "ui.button.click"
+  open: "block.ender_chest.open"
+
+menu:
+  title: "<gradient:#4FC3F7:#B3E5FC><bold>Kits</bold></gradient> <dark_gray>(Pág. {page}/{pages})"
+  preview-title: "<#4FC3F7>Prévia <dark_gray>» <white>{kit}"
+  show-locked: true
+  info-name: "<gradient:#4FC3F7:#B3E5FC><bold>Seus Kits</bold></gradient>"
+  info-lore:
+    - ""
+    - "<dark_gray>▪ <gray>Total: <#4FC3F7>{total}"
+    - "<dark_gray>▪ <gray>Disponíveis: <#4FC3F7>{disponiveis}"
+    - ""
+    - "<dark_gray>by oiVoid"
+  empty: "<red>Nenhum kit disponível"
+  lore:
+    - ""
+    - "<dark_gray>▪ <gray>Itens: <#4FC3F7>{itens}"
+    - "<dark_gray>▪ <gray>Recarga: <#4FC3F7>{recarga}"
+    - ""
+    - "{status}"
+    - ""
+    - "<#81D4FA>▸ <gray>Botão esquerdo: <white>Resgatar"
+    - "<#81D4FA>▸ <gray>Botão direito: <white>Visualizar"
+  status-available: "<green>✔ Disponível"
+  status-locked: "<red>✘ Bloqueado"
+  status-once: "<red>✘ Já resgatado (única vez)"
+  status-cooldown: "<yellow>⌛ Disponível em <white>{tempo}"
+  prev: "<#4FC3F7>« Página anterior"
+  next: "<#4FC3F7>Próxima página »"
+  close: "<red>Fechar"
+  back: "<#4FC3F7>« Voltar"
+  claim: "<green>Resgatar kit"
+
+messages:
+  no-permission: "<red>Você não tem permissão para isso."
+  player-only: "<red>Apenas jogadores podem usar isso."
+  kit-not-found: "<red>Kit não encontrado."
+  kit-exists: "<red>Esse kit já existe."
+  invalid-name: "<red>Nome inválido (use letras, números, - e _ ; máx. 24) ou reservado."
+  invalid-time: "<red>Tempo inválido. Exemplo: <white>1d2h30m10s"
+  player-not-found: "<red>Jogador não encontrado."
+  empty-inventory: "<red>Seu inventário está vazio."
+  hold-item: "<red>Segure um item na mão."
+  no-access: "<red>Você não tem acesso a esse kit."
+  cooldown: "<gray>Aguarde <#4FC3F7>{tempo}</#4FC3F7> para resgatar o kit novamente."
+  once: "<red>Esse kit só pode ser resgatado uma vez."
+  cleared: "<yellow>Seu inventário foi limpo para receber o kit."
+  clear-set: "<gray>Limpar inventário no kit <white>{kit}</white>: <#4FC3F7>{valor}"
+  claimed: "<gray>Você resgatou o kit <white>{kit}<gray>."
+  dropped: "<yellow>Inventário cheio! Alguns itens caíram no chão."
+  claim-title: "<gradient:#4FC3F7:#B3E5FC><bold>KIT RESGATADO</bold></gradient>"
+  claim-subtitle: "<white>{kit}"
+  created: "<gray>Kit <white>{kit}</white> criado com <#4FC3F7>{itens}</#4FC3F7> itens."
+  updated: "<gray>Itens do kit <white>{kit}</white> atualizados."
+  deleted: "<gray>Kit <white>{kit}</white> deletado."
+  icon-set: "<gray>Ícone do kit <white>{kit}</white> alterado."
+  cooldown-set: "<gray>Recarga do kit <white>{kit}</white>: <#4FC3F7>{tempo}"
+  name-set: "<gray>Nome do kit <white>{kit}</white> alterado."
+  perm-set: "<gray>Permissão do kit <white>{kit}</white>: <#4FC3F7>{perm}"
+  given: "<gray>Kit <white>{kit}</white> entregue a <#4FC3F7>{player}</#4FC3F7>."
+  given-target: "<gray>Você recebeu o kit <white>{kit}<gray>."
+  granted: "<gray>Acesso ao kit <white>{kit}</white> concedido a <#4FC3F7>{player}</#4FC3F7> (<white>{tempo}</white>)."
+  granted-target: "<gray>Você recebeu acesso ao kit <white>{kit}</white> (<#4FC3F7>{tempo}</#4FC3F7>)."
+  revoked: "<gray>Acesso ao kit <white>{kit}</white> removido de <#4FC3F7>{player}</#4FC3F7>."
+  revoked-target: "<gray>Seu acesso ao kit <white>{kit}</white> foi removido."
+  not-granted: "<red>Esse jogador não tem esse acesso concedido."
+  reset: "<gray>Recarga do kit <white>{kit}</white> resetada para <#4FC3F7>{player}</#4FC3F7>."
+  reloaded: "<gray>Configurações recarregadas."
+  list-header: "<gray>Kits (<#4FC3F7>{total}</#4FC3F7>):"
+  list-entry: "<dark_gray>▪ <white>{kit} <dark_gray>- <gray>{status}"
+  list-empty: "<red>Nenhum kit cadastrado."
+  help:
+    - "<gradient:#4FC3F7:#B3E5FC><bold>OriumsKits</bold></gradient> <dark_gray>- <gray>by oiVoid"
+    - "<#4FC3F7>/kit <dark_gray>- <gray>Abrir menu"
+    - "<#4FC3F7>/kit <nome> <dark_gray>- <gray>Resgatar kit"
+    - "<#4FC3F7>/kit ver <nome> <dark_gray>- <gray>Visualizar kit"
+    - "<#4FC3F7>/kit lista <dark_gray>- <gray>Listar kits"
+  help-admin:
+    - "<#4FC3F7>/kit criar <nome> [tempo] <dark_gray>- <gray>Cria kit com seu inventário"
+    - "<#4FC3F7>/kit atualizar <nome> <dark_gray>- <gray>Atualiza itens"
+    - "<#4FC3F7>/kit deletar <nome>"
+    - "<#4FC3F7>/kit icone <nome> <dark_gray>- <gray>Item na mão vira ícone"
+    - "<#4FC3F7>/kit cooldown <nome> <tempo|unica|0>"
+    - "<#4FC3F7>/kit nome <nome> <texto> <dark_gray>- <gray>Nome do menu (MiniMessage)"
+    - "<#4FC3F7>/kit permissao <nome> <perm|padrao>"
+    - "<#4FC3F7>/kit limpar <nome> <sim|nao|padrao> <dark_gray>- <gray>Limpa inventário ao resgatar"
+    - "<#4FC3F7>/kit dar <jogador> <nome> <dark_gray>- <gray>Entrega itens"
+    - "<#4FC3F7>/kit setar <jogador> <nome> [tempo] <dark_gray>- <gray>Concede acesso sem permissão"
+    - "<#4FC3F7>/kit tirar <jogador> <nome> <dark_gray>- <gray>Remove acesso concedido"
+    - "<#4FC3F7>/kit resetar <jogador> <nome> <dark_gray>- <gray>Reseta recarga"
+    - "<#4FC3F7>/kit reload"

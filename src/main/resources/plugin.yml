@@ -1,0 +1,23 @@
+name: OriumsKits
+main: dev.oivoid.oriumskits.OriumsKits
+version: 1.1.0
+api-version: '1.21'
+author: oiVoid
+description: Sistema profissional de kits com menu GUI.
+commands:
+  kit:
+    description: Sistema de kits
+    aliases: [kits, oriumskits, okit]
+    permission: oriumskits.use
+permissions:
+  oriumskits.use:
+    default: true
+  oriumskits.admin:
+    description: Gerenciar kits
+    default: op
+  oriumskits.bypass:
+    description: Ignora recarga
+    default: op
+  oriumskits.kit.*:
+    description: Acesso a todos os kits
+    default: false
